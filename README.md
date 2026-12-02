@@ -1,24 +1,31 @@
-# README
+# Archives
+リアルタイムの動画をどこまで見たか記録するWebアプリです。  
+Archive＋TimeでArchivesと名付けました。
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+### 1. サービスの概要
 
-Things you may want to cover:
+Archivesは、配信者のライブ配信を全て視聴したいリスナーのためのWebアプリです。
 
-* Ruby version
+### 2. 主な機能
+#### ユーザー機能
+* ユーザー登録
+* ログイン / ログアウト
 
-* System dependencies
+#### ライブ動画登録機能
+* YouTubeからURLで動画を登録
+* URLから自動で動画タイトル、配信者名、何時から配信したか、配信が終わった時点で自分がどこまで見ていたか記録。
 
-* Configuration
+#### 動画を編集機能
+* 登録した動画を編集（URLの編集、ライブ配信状況）、削除
 
-* Database creation
+#### グラフの表示
+* ％の棒グラフ表示で何％どれくらいみたかわかるように実装
 
-* Database initialization
+### 3. 開発背景
+　自分自身ライブ配信を見たりすることが多いのですが、どうしても配信が夜から朝の長時間だと全てをリアルタイムで追うことは次の日のことも考えると厳しいです。配信を開始した時間から自分が見るのをやめた時間を記録し、後日アーカイブで残った配信時間（配信が終わった時間とアーカイブの動画の長さ）から自分が見るのをやめた時間の続きを計算するのに手間がかかっていました。自動で動画を記録し、ここから再生すれば、自分が見るのをやめた時間から見ることができる機能が欲しく作成しました。
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+### 4. 使用技術
+* Ruby
+* CSS
+* JavaScript
+* SQL
