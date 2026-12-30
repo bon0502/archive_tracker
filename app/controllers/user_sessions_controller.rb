@@ -11,7 +11,7 @@ class UserSessionsController < ApplicationController
       redirect_to root_path, success: "ログインしました。"
     else
       flash.now[:danger] = "メールアドレスまたはパスワードが正しくありません。"
-      render :new
+      render :new, status: :unprocessable_entity
     end
   end
 
