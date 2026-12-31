@@ -14,7 +14,7 @@ Rails.application.routes.draw do
   end
 
   namespace :admin do
-    resources :users, only: %i[index]
+    resources :users, only: %i[index destroy]
   end
 
   get "login" => "user_sessions#new"
