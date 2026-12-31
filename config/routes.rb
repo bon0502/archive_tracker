@@ -13,6 +13,10 @@ Rails.application.routes.draw do
     resource :viewing_position, only: %i[update]
   end
 
+  namespace :admin do
+    resources :users, only: %i[index destroy]
+  end
+
   get "login" => "user_sessions#new"
   post "login" => "user_sessions#create"
   delete "logout" => "user_sessions#destroy"
